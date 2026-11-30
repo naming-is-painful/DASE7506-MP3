@@ -1,0 +1,15 @@
+{
+  "use_hints": true,
+  "use_rules": true,
+  "use_schema_repair": true,
+  "use_retrieve": false,
+  "draft_shortcut": false,
+  "use_llm": false,
+  "max_checks": 6,
+  "rules": {
+    "permute_columns": true,
+    "add_distinct": false,
+    "null_safe_neq": false,
+    "count_distinct": false
+  }
+}
